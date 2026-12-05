@@ -1,3 +1,5 @@
+⚠️ Moved: this game now lives in https://github.com/HappyCademy/happycademy-web under apps/happypawncards, and deploys through that repo's pipelines. This repository is archived and read-only.
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
